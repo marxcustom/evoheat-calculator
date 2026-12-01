@@ -1,4 +1,4 @@
-const CACHE = "evoheat-active-v1";
+const CACHE = "evoheat-active-v2";
 // This app only deletes caches from its own namespace, so it never removes another app's cache.
 const PREFIX = "evoheat-active-";
 const CORE = ["./", "index.html", "app.js", "app.css", "manifest.webmanifest"];
