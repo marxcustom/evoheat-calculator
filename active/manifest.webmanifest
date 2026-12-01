@@ -1,6 +1,6 @@
 {
-  "name": "The Active App",
-  "short_name": "The Active App",
+  "name": "SA Pool Building Pool Heat Pump Calculator",
+  "short_name": "SA Pool Calc",
   "description": "Hourly pool heating calculator on BOM 9 am averages for cities across Australia. This personal calculator is not affiliated with any heat-pump brand.",
   "start_url": "./",
   "scope": "./",
