@@ -48,6 +48,7 @@ const info = await page.evaluate(() => ({
   hidden: !!document.getElementById("root")?.hidden,
   months: document.querySelectorAll("[data-month]").length,
   text: document.body.innerText,
+  selects: [...document.querySelectorAll("select")].map((el) => el.options[el.selectedIndex]?.text || ""),
   geo: !!window.__geoCalled
 }));
 const problems = [];
@@ -60,6 +61,7 @@ if (shown.length !== 1) problems.push("shown " + shown.join(","));
 if (info.text.includes("Fusion")) problems.push("Fusion still shown");
 if (info.text.includes("Sapphire")) problems.push("Sapphire selector");
 if (!info.text.includes("Supply -")) problems.push("price label");
+if (!info.selects.includes("SA") || !info.selects.includes("Adelaide")) problems.push("location " + info.selects.join("|"));
 if (info.geo) problems.push("geolocation");
 if (blocked.length) problems.push("off-server " + [...new Set(blocked)].join(","));
 if (errors.length) problems.push(errors.join(" | "));
