@@ -1,4 +1,4 @@
-const CACHE = "evoheat-riverina-v3";
+const CACHE = "evoheat-riverina-v4";
 // This app only deletes caches from its own namespace, so it never removes another app's cache.
 const PREFIX = "evoheat-riverina-";
 const CORE = ["./", "index.html", "app.js", "app.css", "manifest.webmanifest"];
