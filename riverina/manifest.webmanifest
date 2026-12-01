@@ -1,0 +1,15 @@
+{
+  "name": "Riverina Pools SA - Pool Heat Pump Calculator",
+  "short_name": "Riverina Pool Calc",
+  "description": "Hourly pool heating calculator on BOM 9 am averages for cities across Australia. This personal calculator is not affiliated with any heat-pump brand.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5fa5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
