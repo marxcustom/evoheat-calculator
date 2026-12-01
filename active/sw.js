@@ -1,8 +1,8 @@
-const CACHE = "evoheat-active-v3";
+const CACHE = "evoheat-active-v4";
 // This app only deletes caches from its own namespace, so it never removes another app's cache.
 const PREFIX = "evoheat-active-";
 const CORE = ["./", "index.html", "app.js", "app.css", "manifest.webmanifest"];
-const STATIC = ["icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "img/force-ai.png", "img/sa-pool-building-logo.jpg"];
+const STATIC = ["icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "img/force-ai.png", "img/active-heater.png", "img/sa-pool-building-logo.jpg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(CORE.concat(STATIC).map((u) =>
     fetch(new Request(u, { cache: "reload" })).then((r) => { if (!r.ok) throw new Error(u + " " + r.status); return c.put(u, r); })

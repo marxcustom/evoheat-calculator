@@ -1,8 +1,8 @@
-const CACHE = "evoheat-riverina-v2";
+const CACHE = "evoheat-riverina-v3";
 // This app only deletes caches from its own namespace, so it never removes another app's cache.
 const PREFIX = "evoheat-riverina-";
 const CORE = ["./", "index.html", "app.js", "app.css", "manifest.webmanifest"];
-const STATIC = ["icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "img/force-ai.png", "img/riverina-logo.png", "img/pools/adriatic.webp", "img/pools/alpine.webp", "img/pools/ancona.webp", "img/pools/avalon.webp", "img/pools/bedarra.webp", "img/pools/biscay.webp", "img/pools/hayman-bench.webp", "img/pools/hayman-lounger.webp", "img/pools/laguna.webp", "img/pools/mantra.webp", "img/pools/marbella.webp", "img/pools/rio.webp", "img/pools/sirocco.webp", "img/pools/sorrento.webp"];
+const STATIC = ["icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "img/force-ai.png", "img/active-heater.png", "img/riverina-logo.png", "img/pools/adriatic.webp", "img/pools/alpine.webp", "img/pools/ancona.webp", "img/pools/avalon.webp", "img/pools/bedarra.webp", "img/pools/biscay.webp", "img/pools/hayman-bench.webp", "img/pools/hayman-lounger.webp", "img/pools/laguna.webp", "img/pools/mantra.webp", "img/pools/marbella.webp", "img/pools/rio.webp", "img/pools/sirocco.webp", "img/pools/sorrento.webp"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(CORE.concat(STATIC).map((u) =>
     fetch(new Request(u, { cache: "reload" })).then((r) => { if (!r.ok) throw new Error(u + " " + r.status); return c.put(u, r); })
