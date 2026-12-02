@@ -1,4 +1,5 @@
-const CACHE = "evoheat-alpha-pools-v2";
+const CACHE = "evoheat-alpha-pools-v3";
+// index.html is a navigation request, so isCore serves it network-first and falls back to this cache when offline.
 // This app only deletes caches from its own namespace, so it never removes another app's cache.
 const PREFIX = "evoheat-alpha-pools-";
 const CORE = ["./", "index.html", "app.js", "app.css", "manifest.webmanifest"];
