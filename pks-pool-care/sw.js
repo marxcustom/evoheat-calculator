@@ -1,6 +1,6 @@
-// Retires the PK's Pool Care app. The notice is stored as evoheat-pks-pool-care-v2.
+// Retires the PK's Pool Care app. The notice is stored as evoheat-pks-pool-care-v3.
 // Older caches in this app's namespace are deleted. Other apps are left alone.
-const CACHE = "evoheat-pks-pool-care-v2";
+const CACHE = "evoheat-pks-pool-care-v3";
 const PREFIX = "evoheat-pks-pool-care-";
 const NOTICE = ["./","index.html","img/pks-pool-care-logo.jpg"];
 
